@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fullstack App with AI Chat</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center mt-5">Welcome to My Fullstack App</h1>
+        <div class="row justify-content-center mt-4">
+            <div class="col-12 col-md-10 col-lg-8">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title text-center mb-3">AI Chat Assistant</h5>
+                        <div class="iframe-container">
+                            <div class="loading-spinner" id="loading-spinner"></div>
+                            <iframe 
+                                id="ai-assistant" 
+                                src="http://localhost:3000/iframe-content"
+                                frameborder="0"
+                                title="AI Chat Assistant"
+                                sandbox="allow-scripts allow-same-origin allow-forms">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- CORS Test Section -->
+        <div class="row justify-content-center mt-4">
+            <div class="col-12 col-md-10 col-lg-8">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">CORS Test</h5>
+                        <button id="test-cors" class="btn btn-primary">Test CORS Connection</button>
+                        <div id="cors-result" class="mt-2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
